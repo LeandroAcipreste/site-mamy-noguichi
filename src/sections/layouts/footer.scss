@@ -1,0 +1,40 @@
+@use'../abstracts/variables.scss';
+@use'../base/typography.scss';
+
+.footer{
+    height: 3.5rem;
+    background-color: variables.$tertiary-color;
+    text-align: center;
+    
+    &-ajust-size{
+        margin-bottom: 0;
+        width: 40px;
+
+        &-img{
+            width: 30%;
+        }
+    }
+
+    &-p{
+        font-family:typography.$fontPrimary;
+        font-size: 1rem;
+    }
+
+}
+
+.footer-primary{
+
+    background-color: variables.$primaryColor;
+
+    &-icon{
+        width: 16px;
+        height: 16px;
+    }
+
+    &-p{
+        font-family: typography.$fontPrimary;
+        font-weight: bold;
+        color: variables.$secondaryColor;
+    }
+}
+

@@ -1,0 +1,217 @@
+* {
+  caret-color: transparent;
+}
+
+@font-face {
+  font-family: "callinda";
+  src: url("/src/fonts/Callinda.eot"); /* IE9 */
+  src: url("/src/fonts/Callinda.eot?#iefix") format("embedded-opentype"), url("/src/fonts/Callinda.woff") format("woff"), url("/src/fonts/Callinda.ttf") format("truetype"), url("/src/fonts/Callinda.svg#callinda") format("svg"); /* Legacy iOS */
+  font-weight: normal;
+  font-style: normal;
+}
+.header {
+  width: 100%;
+  background-color: #2e4129;
+  caret-color: transparent;
+}
+.header-title {
+  font-family: "callinda", cursive;
+  color: #b39344;
+  font-size: 6rem;
+}
+.header-img-logo {
+  margin: 0;
+  padding: 0;
+  margin-top: 0;
+  width: 100%;
+}
+.header-menu-start {
+  margin: 0 auto;
+  list-style: none;
+}
+.header-menu-start-img-top-botton {
+  width: 30%;
+}
+.header-menu-start-img-top-botton-img {
+  width: 100%;
+}
+
+.footer {
+  height: 3.5rem;
+  background-color: #e5c9a8;
+  text-align: center;
+}
+.footer-ajust-size {
+  margin-bottom: 0;
+  width: 40px;
+}
+.footer-ajust-size-img {
+  width: 30%;
+}
+.footer-p {
+  font-family: "Quicksand", sans-serif;
+  font-size: 1rem;
+}
+
+.footer-primary {
+  background-color: #2e4129;
+}
+.footer-primary-icon {
+  width: 16px;
+  height: 16px;
+}
+.footer-primary-p {
+  font-family: "Quicksand", sans-serif;
+  font-weight: bold;
+  color: #b39344;
+}
+
+.header-page {
+  background-color: #2e4129;
+}
+.header-page-img {
+  width: 100px;
+  height: 100px;
+}
+.header-page-img-size {
+  width: 100%;
+}
+
+.header-title-pages {
+  font-family: "callinda", cursive;
+  font-size: 2rem;
+  color: #b39344;
+}
+
+.navbar-ajust {
+  background-color: #2e4129;
+  gap: 3px;
+}
+
+.navbar-img {
+  width: 100px;
+  height: 100px;
+  margin-bottom: 0 auto;
+}
+.navbar-img-size {
+  width: 100%;
+}
+
+.section-background-secondary {
+  background-color: #e5c9a8;
+}
+
+.section-background-primary {
+  background-color: #2e4129;
+}
+
+.section-background-img {
+  margin-top: 3rem;
+  position: absolute;
+  right: 0;
+  height: 500px;
+  opacity: 0.8;
+  z-index: 0;
+}
+
+.text-section {
+  color: #b39344;
+}
+
+.page-title {
+  font-family: "callinda", cursive;
+  font-size: 6rem;
+  color: #b39344;
+}
+.page-title-img {
+  width: 160px;
+}
+
+.first-branding {
+  display: block;
+  width: 95%;
+}
+
+.border-img {
+  border: 2px solid #b39344;
+  border-radius: 5px;
+}
+
+.second-branding {
+  padding: 0;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.second-branding-img {
+  box-sizing: border-box;
+  width: 100vw;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.dove-box {
+  position: relative;
+}
+.dove-box-img {
+  left: -40;
+  position: absolute;
+  z-index: 1;
+}
+
+.img-logos-config {
+  width: 180px;
+  height: 140px;
+}
+
+.ballet-criativo {
+  width: 130px;
+  height: 100;
+}
+
+.logo-container {
+  width: 200px;
+  background-color: #f1e1cf; /* Fundo das logomarcas */
+  border: 2px solid #b39344; /* Borda dourada */
+  padding: 20px 20px;
+  text-align: center;
+  border-radius: 5px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.btn__primary {
+  background-image: url(/src/img/botao22.png);
+  color: #2e4129;
+  font-family: "Quicksand", sans-serif;
+  font-weight: bold;
+  width: 40%;
+}
+.btn__primary:hover {
+  filter: brightness(0.5);
+  border: 1px solid #b39344;
+}
+
+.btn__secondary {
+  background-image: url(/src/img/botao22.png);
+  color: #2e4129;
+  font-family: "Quicksand", sans-serif;
+  font-weight: bold;
+  width: 100%;
+  margin-right: 5px;
+}
+.btn__secondary:hover {
+  filter: brightness(0.5);
+  border: 1px solid #b39344;
+}
+
+.carrousel-button {
+  width: 10%;
+  height: 3rem;
+  margin-top: 100px;
+  border-radius: 50%;
+  background-color: #2e4129;
+}
+
+/*# sourceMappingURL=main.css.map */

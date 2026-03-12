@@ -1,0 +1,38 @@
+@use'../abstracts/variables.scss';
+@use'../base/typography.scss';
+
+.header{
+    width: 100%;
+    background-color: variables.$primaryColor;
+    caret-color: transparent;
+    
+
+    &-title{
+        font-family: typography.$fontCallinda;
+        color: variables.$secondaryColor;
+        font-size: 6rem;
+    }
+
+    &-img-logo{
+        margin: 0;
+        padding: 0;
+        margin-top: 0;
+        width: 100%;
+    }
+
+    &-menu-start{
+        margin: 0 auto;
+        list-style: none;
+        
+        &-img-top-botton{
+            width: 30%;
+    
+    
+            &-img{
+                width: 100%;
+            }
+        }
+    }
+
+
+}

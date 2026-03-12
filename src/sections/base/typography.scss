@@ -1,0 +1,15 @@
+//Estilo de fonts
+@font-face {
+    font-family: 'callinda';
+    src: url('/src/fonts/Callinda.eot'); /* IE9 */
+    src: url('/src/fonts/Callinda.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+         url('/src/fonts/Callinda.woff') format('woff'), /* Modern browsers */
+         url('/src/fonts/Callinda.ttf') format('truetype'), /* Safari, Android, iOS */
+         url('/src/fonts/Callinda.svg#callinda') format('svg'); /* Legacy iOS */
+    font-weight: normal;
+    font-style: normal;
+}
+$fontPrimary: "Quicksand", sans-serif;
+$fontSecundary: 'Roboto', sans-serif;
+$fontCallinda: 'callinda', cursive;
+

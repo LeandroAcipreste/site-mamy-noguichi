@@ -1,0 +1,40 @@
+@use'../abstracts/variables.scss';
+@use'../base/typography.scss';
+
+.btn__primary{
+    background-image: url(/src/img/botao22.png);
+    color: variables.$primaryColor;
+    font-family: typography.$fontPrimary;
+    font-weight: bold;
+    width: 40%;
+    
+
+    &:hover{
+        filter: brightness(0.5);
+        border: 1px solid variables.$secondaryColor;
+    }
+}
+
+.btn__secondary{
+    background-image: url(/src/img/botao22.png);
+    color: variables.$primaryColor;
+    font-family: typography.$fontPrimary;
+    font-weight: bold;
+    width: 100%;
+    margin-right: 5px;
+    
+
+    &:hover{
+        filter: brightness(0.5);
+        border: 1px solid variables.$secondaryColor;
+    }
+}
+
+.carrousel-button{
+
+    width: 10%;
+    height: 3rem;
+    margin-top: 100px;
+    border-radius: 50%;
+    background-color: variables.$primaryColor;
+}

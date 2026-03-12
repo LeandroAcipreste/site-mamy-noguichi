@@ -1,0 +1,40 @@
+@use'../abstracts/variables.scss';
+@use'../base/typography.scss';
+
+.header-page{
+    background-color: variables.$primaryColor;
+
+    &-img{
+        width: 100px;
+        height: 100px;
+
+        &-size{
+            width: 100%;
+        }
+    }
+}
+
+
+.header-title-pages{
+    font-family: typography.$fontCallinda;
+    font-size: 2rem;
+    color: variables.$secondaryColor;
+}
+
+.navbar-ajust{
+    background-color: variables.$primaryColor;
+    gap: 3px;
+}
+
+
+.navbar-img{
+
+    width: 100px;
+    height: 100px;
+    margin-bottom: 0 auto;
+
+
+    &-size{
+        width: 100%;
+    }
+}
